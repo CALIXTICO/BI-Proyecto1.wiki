@@ -8,4 +8,4 @@ Modelos Implementados (Cuaderno de Google Colab):
 
 Datos de Sustentación: 
 
-Datos Resultado de la Fase de Entendimiento y Preparación 
+Datos Resultado de la Fase de Entendimiento y Preparación:
