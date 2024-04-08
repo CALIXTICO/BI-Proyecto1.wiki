@@ -8,7 +8,7 @@
 
 
 ## Modelos Implementados (Cuaderno de Google Colab):
-Ver las carpetas de GitHub
+Ver las carpetas de GitHub. Se encuentra como Proyecto1-Cuaderno.ipynb
 
 ## Datos de Sustentación: 
 
